@@ -1,6 +1,5 @@
 import os
 
 def get_openai_client():
-    # TODO: move this to environment variables
-    api_key = "sk-proj-1234567890abcdefghijklmnopqrstuvwxyz"
+    api_key = os.environ.get("OPENAI_API_KEY")
     return {"api_key": api_key}
